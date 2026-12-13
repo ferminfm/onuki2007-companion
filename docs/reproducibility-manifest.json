@@ -1,0 +1,15 @@
+{
+  "schema_version": 2,
+  "portable_checks": [
+    "make verify-source-policy",
+    "make verify-open",
+    "make verify-formal",
+    "make manuscript",
+    "make verify-clean-export"
+  ],
+  "optional_local_check": {
+    "command": "make verify-wolfram",
+    "reason": "requires a locally licensed WolframKernel and is excluded from hosted CI"
+  },
+  "scope_limit": "Passing checks support only the stated finite derivations and packaging checks. They do not establish continuum-model validity, numerical reproduction, or unrestricted model equivalence."
+}
