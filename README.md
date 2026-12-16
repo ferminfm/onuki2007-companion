@@ -53,7 +53,7 @@ Consult the original works listed in the [bibliography](references/onuki2007_com
 for the cited equations and page references. Source PDFs and scans are excluded.
 See [reuse and attribution](REUSE_STATUS.md) for citation and redistribution guidance.
 
-## License
+## Reuse terms
 
 Different licenses apply to different kinds of material:
 
