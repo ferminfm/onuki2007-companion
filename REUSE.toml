@@ -1,0 +1,25 @@
+version = 1
+SPDX-PackageName = "Onuki 2007 Guided Derivation Companion"
+SPDX-PackageSupplier = "Fermin Franco-Medrano"
+
+# Default: software under MIT.
+[[annotations]]
+path = ["**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Fermin Franco-Medrano"
+SPDX-License-Identifier = "MIT"
+
+# Explanatory text and figures under CC BY 4.0.
+[[annotations]]
+path = ["**.md", "**.tex"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Fermin Franco-Medrano"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Check maps, manifests and bibliography under CC0 1.0.
+[[annotations]]
+path = ["docs/**.csv", "docs/**.json", "references/*.bib"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Fermin Franco-Medrano"
+SPDX-License-Identifier = "CC0-1.0"
+

@@ -12,7 +12,7 @@ from pathlib import Path
 from export_standalone import public_path, selected_paths
 
 
-REQUIRED = {"README.md", "REUSE_STATUS.md", "REPRODUCIBILITY.md", "Makefile", "main.tex", "docs/verification-index.md"}
+REQUIRED = {"LICENSE", "README.md", "REUSE_STATUS.md", "REPRODUCIBILITY.md", "Makefile", "main.tex", "docs/verification-index.md"}
 
 
 def check_export(root: Path) -> None:

@@ -51,7 +51,20 @@ nonisothermal residual, and non-equivalent energy/entropy/wall objects separate.
 
 Consult the original works listed in the [bibliography](references/onuki2007_companion.bib)
 for the cited equations and page references. Source PDFs and scans are excluded.
-[Reuse status](REUSE_STATUS.md) explains the intentional absence of a license grant.
+See [reuse and attribution](REUSE_STATUS.md) for citation and redistribution guidance.
+
+## License
+
+Different licenses apply to different kinds of material:
+
+| Material | License |
+|---|---|
+| Explanatory text: manuscript sources and Markdown documentation | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Original TikZ figures | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Software: Python, shell, Wolfram Language and Lean code, tests, build and workflow configuration | [MIT](https://opensource.org/license/mit) |
+| Check maps, manifests and bibliography | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+The [LICENSE](LICENSE) file gives the full scope of each license, attribution guidance and third-party exclusions. The full license texts are in [license-texts/](license-texts/), and [REUSE.toml](REUSE.toml) records the license of each file with SPDX identifiers. These licenses cover only the author's original contributions; cited publications and dependencies keep their own rights.
 
 ## Build and verification
 

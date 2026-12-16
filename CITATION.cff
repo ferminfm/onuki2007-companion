@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you cite this companion, cite the original Onuki article for its source theory and identify this repository as a derivation companion."
+message: "If you cite this companion, cite the original Onuki article for its source theory and identify this repository as a derivation companion. Licenses differ by material: explanatory text and figures are CC-BY-4.0, software is MIT (the license field below), and check maps, manifests and the bibliography are CC0-1.0. See LICENSE."
 title: "Onuki 2007 Guided Derivation Companion"
 type: software
 authors:
   - name: "Fermin Franco"
 repository-code: "https://github.com/ferminfm/onuki2007-companion"
 abstract: "Original guided derivations and finite verification scaffolds for selected equations in Onuki's 2007 dynamic van der Waals theory."
-license: "NOASSERTION"
+license: MIT
